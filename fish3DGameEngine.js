@@ -106,7 +106,7 @@ const FISH_SPECIES = {
         speed: 100, size: 80, spawnWeight: 1.5,
         color: 0x2266aa, movementPattern: 'burstSprint'
     },
-    hammerheadShark: {
+    hammerhead: {
         id: 4, name: 'Hammerhead Shark', category: 'rare', tier: 5,
         health: 550, hpRange: [400, 600], multiplier: 520, rewardRange: [378, 567],
         speed: 50, size: 85, spawnWeight: 1.5,
